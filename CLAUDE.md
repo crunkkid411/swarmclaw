@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+**Temp folder rule (Jordan, 2026-12-22, every agent):** put every test or temporary file in a folder named `temp` or `test` in your own workspace, or in `C:\Users\only1\AppData\Local\Temp\claude\`, and delete it yourself before you finish; you may delete only what your own session made there (hooks block everything else), and never ask Jordan to delete, run or install anything.
+
 ### Keeping Instructions in Sync
 - **`CLAUDE.md` and `AGENTS.md` must stay in sync.** When you add, edit, or remove a rule in one file, apply the same change to the other. They contain the same project guidelines — one for Claude Code, one for other coding agents.
 
